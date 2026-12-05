@@ -276,6 +276,15 @@ pre {
   font-weight: 700;
 }
 
+/* Standalone text links: grow the tap area to ~44px without moving anything. */
+.links a,
+.case-link a,
+.all a {
+  display: inline-block;
+  padding-block: 0.65rem;
+  margin-block: -0.65rem;
+}
+
 /* ---------- Chips ---------- */
 .chips {
   display: flex;
