@@ -2,7 +2,7 @@ import type { Lang } from './i18n';
 import { routes } from './i18n';
 import { site, contact, career } from './content';
 
-const SITE = 'https://luisbobadilladias.github.io';
+const SITE = 'https://luisbobadilladias.com';
 
 export function personSchema(lang: Lang) {
   const s = site[lang];

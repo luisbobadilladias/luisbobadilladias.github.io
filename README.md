@@ -64,6 +64,8 @@ Posts live on Substack (`substack` in `src/content/contact.json`). The site only
 
 Every push to `master` builds and deploys through `.github/workflows/deploy.yml`. In the repo settings, **Pages → Source** must be set to **GitHub Actions**.
 
+The site is served at **https://luisbobadilladias.com** (registered and DNS on Cloudflare, records set to DNS only, custom domain set in **Pages → Custom domain**). The old `luisbobadilladias.github.io` address redirects there. If the domain ever changes, update `site` in `astro.config.mjs` and `SITE` in `src/lib/seo.ts`.
+
 ## Notes
 
 - No analytics or tracking scripts.
