@@ -1,7 +1,7 @@
 ---
 title: Distribuidora Ñandutí
 summary: A practice dataset for a made-up Paraguayan distributor.
-status: available
+status: in-progress
 tags: [Dataset, pandas, Excel]
 order: 2
 ---

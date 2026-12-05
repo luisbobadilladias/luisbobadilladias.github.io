@@ -1,7 +1,7 @@
 ---
 title: Distribuidora Ñandutí
 summary: Un dataset de práctica de una distribuidora paraguaya ficticia.
-status: available
+status: in-progress
 tags: [Dataset, pandas, Excel]
 order: 2
 ---
