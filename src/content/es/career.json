@@ -56,13 +56,13 @@
   "educationTitle": "Formación",
   "education": [
     {
-      "degree": "Máster en Ciencias de la Computación (MS)",
+      "degree": "Maestría en Ciencias de la Computación (MS)",
       "school": "Kansas State University",
       "year": "2020",
       "text": "Investigación en procesamiento de lenguaje natural en colaboración con Lawrence Livermore National Laboratory."
     },
     {
-      "degree": "Licenciatura en Ciencias de la Computación (BS)",
+      "degree": "Licenciatura en Ciencias Informáticas (BS)",
       "school": "Kansas State University",
       "year": "2018"
     }
@@ -70,8 +70,7 @@
   "certsTitle": "Certificaciones",
   "certs": [
     { "name": "Apache Airflow Fundamentals", "issuer": "Astronomer", "year": "2023", "badge": "airflow" },
-    { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services", "year": "2023", "badge": "aws_cloud_practitioner" },
-    { "name": "Diplomado en Análisis de Big Data", "issuer": "UCOM", "year": "2022" }
+    { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services", "year": "2023", "badge": "aws_cloud_practitioner" }
   ],
   "skillsTitle": "Herramientas",
   "skills": [
