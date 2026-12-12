@@ -1,6 +1,6 @@
 {
   "title": "Luis Bobadilla Dias, Data Platform Engineer",
-  "description": "Data Platform Engineer in Asunción, Paraguay, with 6+ years in software and data engineering. I design and run AWS lakehouses with dbt and Airflow, and consult for companies on their data platforms.",
+  "description": "Data Platform Engineer in Asunción, Paraguay, with 6+ years in software and data engineering. I design and run AWS lakehouses with dbt and Airflow, and share what I learn along the way.",
   "greeting": "Hi, I'm Luis.",
   "tagline": "I'm a Data Platform Engineer with 6+ years in software and data engineering, the last 4 in banking and fintech. I design and run data platforms on AWS that hold up in production and that teams can use on their own.",
   "photoAlt": "Luis Bobadilla Dias smiling, wearing glasses and a black polo shirt, arms crossed",
@@ -14,11 +14,11 @@
       "link": "See my career"
     },
     {
-      "route": "consulting",
-      "eyebrow": "For companies",
-      "title": "Consulting",
-      "text": "Pipelines, AWS architecture, cloud costs, and reports that build themselves.",
-      "link": "See services"
+      "route": "projects",
+      "eyebrow": "Learning in public",
+      "title": "Projects and writing",
+      "text": "Open projects where I try new tools, like CDC with Debezium and Iceberg, and what I learn along the way.",
+      "link": "See projects"
     }
   ],
   "nowTitle": "Now",

@@ -1,6 +1,6 @@
 # luisbobadilladias.github.io
 
-My personal site: full-time work, consulting and side projects. Built with [Astro](https://astro.build) as a static site and deployed to GitHub Pages by GitHub Actions.
+My personal site: my work as a data engineer, side projects, and what I'm learning. Built with [Astro](https://astro.build) as a static site and deployed to GitHub Pages by GitHub Actions.
 
 - Spanish (default): `/`
 - English: `/en/`
@@ -30,9 +30,7 @@ src/content/
     home.json           home tagline and the cards
     now.md              the "Ahora / Now" block on the home page
     career.json         Plub narrative, timeline, education, certifications, skills
-    consulting.json     services, process, CTA copy
     projects.json       projects page headings and the Substack blurb
-    cases/*.md          consulting case studies (one file each)
     projects/*.md       project cards (one file each)
 ```
 
@@ -42,12 +40,11 @@ If you change something in `es/`, change it in `en/` too.
 
 Edit `src/content/es/now.md` and `src/content/en/now.md`. Change `updated:` to today's date.
 
-### Add a case study or project
+### Add a project
 
-Copy an existing file in `src/content/es/cases/` (or `projects/`), rename it, edit the frontmatter, and do the same in `en/`.
+Copy an existing file in `src/content/es/projects/`, rename it, edit the frontmatter, and do the same in `en/`.
 
-- Cases are sorted by `order`. Set `placeholder: true` to show a "details coming soon" card.
-- Projects use `status`: `in-progress`, `available` or `archived`. Optional `url` and `repo`.
+- Projects are sorted by `order` and use `status`: `in-progress`, `available` or `archived`. Optional `url` and `repo`.
 
 ### Writing
 

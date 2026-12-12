@@ -2,13 +2,12 @@
   "name": "Luis Bobadilla Dias",
   "role": "Data Platform Engineer",
   "location": "Asunción, Paraguay",
-  "description": "Luis Bobadilla Dias, Data Platform Engineer en Asunción. Lakehouses en AWS, dbt y Airflow en producción, y consultoría de datos para empresas.",
+  "description": "Luis Bobadilla Dias, Data Platform Engineer en Asunción. Lakehouses en AWS, dbt y Airflow en producción, y lo que voy aprendiendo en el camino.",
   "skipLink": "Saltar al contenido",
   "navLabel": "Principal",
   "nav": {
     "home": "Inicio",
     "career": "Carrera",
-    "consulting": "Consultoría",
     "projects": "Proyectos"
   },
   "langToggle": {
@@ -18,10 +17,10 @@
   "themeToggle": "Modo oscuro",
   "footer": {
     "title": "Hablemos",
-    "text": "¿Tenés un proyecto de datos? Escribime.",
+    "text": "¿Querés charlar de datos o de algo que escribí? Escribime.",
     "emailLabel": "Email",
     "whatsappLabel": "WhatsApp",
-    "whatsappMessage": "Hola Luis, vi tu sitio y te quería consultar sobre ",
+    "whatsappMessage": "Hola Luis, vi tu sitio y te quería escribir sobre ",
     "rights": "Hecho con {heart} en Asunción, Paraguay."
   },
   "ui": {
