@@ -25,10 +25,6 @@ export async function getNow(lang: Lang) {
   return (await getCollection('now', inLang(lang)))[0];
 }
 
-export function whatsappUrl(message: string) {
-  return `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(message)}`;
-}
-
 export function mailtoUrl(subject?: string) {
   return `mailto:${contact.email}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`;
 }

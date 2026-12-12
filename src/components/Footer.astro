@@ -1,6 +1,6 @@
 ---
 import type { Lang } from '../lib/i18n';
-import { site, contact, whatsappUrl, mailtoUrl } from '../lib/content';
+import { site, contact, mailtoUrl } from '../lib/content';
 import { brandIcons } from '../lib/icons';
 
 interface Props {
@@ -14,7 +14,6 @@ const [rightsBefore, rightsAfter = ''] = f.rights.split('{heart}');
 // Email shows the address so it can be copied; the rest show the network name.
 const links = [
   { label: f.emailLabel, href: mailtoUrl(), text: contact.email, icon: 'mail' },
-  { label: f.whatsappLabel, href: whatsappUrl(f.whatsappMessage), text: 'WhatsApp', icon: 'whatsapp' },
   { label: 'LinkedIn', href: contact.linkedin, text: 'LinkedIn', icon: 'linkedin' },
   { label: 'GitHub', href: contact.github, text: 'GitHub', icon: 'github' },
   { label: 'Substack', href: contact.substack, text: 'Substack', icon: 'substack' },

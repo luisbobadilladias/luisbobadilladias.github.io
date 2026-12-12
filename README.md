@@ -24,7 +24,7 @@ All copy is in `src/content/`. You never need to touch components to change text
 
 ```
 src/content/
-  contact.json          email, WhatsApp number, LinkedIn, GitHub, Instagram (shared)
+  contact.json          email, LinkedIn, GitHub, Instagram (shared)
   es/  en/              one folder per language, same file names in both
     site.json           nav labels, footer, small UI strings, default SEO description
     home.json           intro, LinkedIn link text, Projects and Writing headings, Substack blurb
