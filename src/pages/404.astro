@@ -1,20 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site } from '../lib/content';
-const ui = site.es.ui;
-const en = site.en.ui;
+const ui = site.en.ui;
+const es = site.es.ui;
 ---
 
-<Base lang="es" title={ui.notFoundTitle} description={ui.notFoundText} altPath="/en/" noindex>
+<Base lang="en" title={ui.notFoundTitle} description={ui.notFoundText} altPath="/es/" noindex>
   <section class="page-head wrap">
     <div>
       <p class="eyebrow">404</p>
       <h1>{ui.notFoundTitle}</h1>
       <p class="lead">{ui.notFoundText}</p>
-      <p lang="en" class="muted">{en.notFoundTitle}. {en.notFoundText}</p>
+      <p lang="es" class="muted">{es.notFoundTitle}. {es.notFoundText}</p>
       <div class="actions">
         <a class="btn btn-primary" href="/">{ui.notFoundHome}</a>
-        <a class="btn btn-secondary" href="/en/" lang="en">{en.notFoundHome}</a>
+        <a class="btn btn-secondary" href="/es/" lang="es">{es.notFoundHome}</a>
       </div>
     </div>
   </section>

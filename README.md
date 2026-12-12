@@ -2,8 +2,10 @@
 
 My personal site: one page with a short intro, my side projects and a link to my writing. The full CV lives on LinkedIn. Built with [Astro](https://astro.build) as a static site and deployed to GitHub Pages by GitHub Actions.
 
-- Spanish (default): `/`
-- English: `/en/`
+- English (default): `/`
+- Spanish: `/es/`
+
+Every piece of content needs both an English and a Spanish version.
 
 ## Run it locally
 

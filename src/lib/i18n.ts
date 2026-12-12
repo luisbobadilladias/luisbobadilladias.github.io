@@ -1,10 +1,10 @@
 export type Lang = 'es' | 'en';
 export const langs: Lang[] = ['es', 'en'];
-export const defaultLang: Lang = 'es';
+export const defaultLang: Lang = 'en';
 
 /** Every page exists in both languages. The ES/EN toggle and hreflang tags use this map. */
 export const routes = {
-  home: { es: '/', en: '/en/' },
+  home: { en: '/', es: '/es/' },
 } as const;
 
 export type RouteKey = keyof typeof routes;
