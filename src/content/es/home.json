@@ -1,8 +1,8 @@
 {
-  "title": "Luis Bobadilla Dias, Data Platform Engineer",
-  "description": "Data Platform Engineer en Asunción, con más de 6 años en software y datos. Diseño y opero lakehouses en AWS con dbt y Airflow, y comparto lo que voy aprendiendo.",
+  "title": "Luis Bobadilla Dias, Senior Data Engineer",
+  "description": "Senior Data Engineer en Asunción, con más de 6 años en software y datos. Diseño y opero lakehouses en AWS con dbt y Airflow, y comparto lo que voy aprendiendo.",
   "greeting": "Hola, soy Luis.",
-  "tagline": "Soy Data Platform Engineer, con más de 6 años en software y datos, los últimos 4 en banca y fintech. Diseño y opero plataformas de datos en AWS que funcionan en producción y que los equipos pueden usar por su cuenta.",
+  "tagline": "Soy Senior Data Engineer, con más de 6 años en software y datos, los últimos 4 en banca y fintech. Diseño y opero plataformas de datos en AWS que funcionan en producción y que los equipos pueden usar por su cuenta.",
   "photoAlt": "Luis Bobadilla Dias, sonriendo con lentes y remera negra, de brazos cruzados",
   "cardsTitle": "En qué trabajo",
   "cards": [
