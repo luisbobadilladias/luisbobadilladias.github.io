@@ -19,11 +19,4 @@ const projects = defineCollection({
   }),
 });
 
-const now = defineCollection({
-  loader: glob({ pattern: '*/now.md', base, generateId: keepPath }),
-  schema: z.object({
-    updated: z.coerce.date(),
-  }),
-});
-
-export const collections = { projects, now };
+export const collections = { projects };

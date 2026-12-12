@@ -21,10 +21,6 @@ export async function getProjects(lang: Lang) {
   return (await getCollection('projects', inLang(lang))).sort((a, b) => a.data.order - b.data.order);
 }
 
-export async function getNow(lang: Lang) {
-  return (await getCollection('now', inLang(lang)))[0];
-}
-
 export function mailtoUrl(subject?: string) {
   return `mailto:${contact.email}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`;
 }

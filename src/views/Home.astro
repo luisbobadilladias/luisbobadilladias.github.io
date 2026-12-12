@@ -4,9 +4,8 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import type { Lang } from '../lib/i18n';
 import { routes, sections, otherLang } from '../lib/i18n';
-import { home, site, contact, getNow, getProjects } from '../lib/content';
+import { home, site, contact, getProjects } from '../lib/content';
 import { brandIcons } from '../lib/icons';
-import { postDate } from '../lib/format';
 import { personSchema } from '../lib/seo';
 import photo from '../assets/luis.jpg';
 import space from '../assets/space.jpg';
@@ -21,8 +20,6 @@ const ui = s.ui;
 const projects = await Promise.all(
   (await getProjects(lang)).map(async (p) => ({ ...p, Content: (await render(p)).Content })),
 );
-const now = await getNow(lang);
-const { Content: NowContent } = await render(now);
 ---
 
 <Base
@@ -117,19 +114,6 @@ const { Content: NowContent } = await render(now);
     </div>
   </section>
 
-  <section class="wrap" aria-labelledby="now-title">
-    <div class="band now">
-      <div class="band-head">
-        <h2 id="now-title">{t.nowTitle}</h2>
-        <p class="now-date muted">
-          {t.nowUpdated}: <time datetime={now.data.updated.toISOString().slice(0, 10)}>{postDate(lang, now.data.updated)}</time>
-        </p>
-      </div>
-      <div class="prose now-body">
-        <NowContent />
-      </div>
-    </div>
-  </section>
 </Base>
 
 <style>
@@ -269,23 +253,5 @@ const { Content: NowContent } = await render(now);
     height: 2rem;
     flex: none;
     color: var(--accent);
-  }
-  .now {
-    display: grid;
-    gap: 0.5rem;
-  }
-  .now-date {
-    font-size: 0.9rem;
-    margin: 0;
-  }
-  .band-head {
-    flex-wrap: wrap;
-    align-items: baseline;
-  }
-  .now-body :global(ul) {
-    margin: 0;
-  }
-  .now-body :global(strong) {
-    color: var(--band-text);
   }
 </style>

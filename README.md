@@ -28,15 +28,10 @@ src/content/
   es/  en/              one folder per language, same file names in both
     site.json           nav labels, footer, small UI strings, default SEO description
     home.json           intro, LinkedIn link text, Projects and Writing headings, Substack blurb
-    now.md              the "Ahora / Now" block on the home page
     projects/*.md       project cards (one file each)
 ```
 
 If you change something in `es/`, change it in `en/` too.
-
-### Update the "Now" block
-
-Edit `src/content/es/now.md` and `src/content/en/now.md`. Change `updated:` to today's date.
 
 ### Add a project
 
