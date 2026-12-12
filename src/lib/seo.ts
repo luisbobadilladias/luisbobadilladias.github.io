@@ -1,6 +1,6 @@
 import type { Lang } from './i18n';
 import { routes } from './i18n';
-import { site, contact, career } from './content';
+import { site, contact } from './content';
 
 const SITE = 'https://luisbobadilladias.com';
 
@@ -19,7 +19,7 @@ export function personSchema(lang: Lang) {
     address: { '@type': 'PostalAddress', addressLocality: 'Asunción', addressCountry: 'PY' },
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Kansas State University' },
     knowsLanguage: ['es', 'en', 'pt'],
-    knowsAbout: career[lang].skills.flatMap((g) => g.items),
-    sameAs: [contact.linkedin, contact.github, contact.instagram].filter(Boolean),
+    knowsAbout: ['Data engineering', 'AWS', 'Python', 'SQL', 'dbt', 'Airflow', 'Apache Iceberg', 'Debezium'],
+    sameAs: [contact.linkedin, contact.github, contact.substack, contact.instagram].filter(Boolean),
   };
 }

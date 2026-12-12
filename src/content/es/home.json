@@ -4,23 +4,12 @@
   "greeting": "Hola, soy Luis.",
   "tagline": "Soy Senior Data Engineer, con más de 6 años en software y datos, los últimos 4 en banca y fintech. Diseño y opero plataformas de datos en AWS que funcionan en producción y que los equipos pueden usar por su cuenta.",
   "photoAlt": "Luis Bobadilla Dias, sonriendo con lentes y remera negra, de brazos cruzados",
-  "cardsTitle": "En qué trabajo",
-  "cards": [
-    {
-      "route": "career",
-      "eyebrow": "Tiempo completo",
-      "title": "Data Engineering",
-      "text": "Lakehouse multi-tenant en AWS, construido desde cero en Plub: S3, Glue, Athena, Lake Formation, dbt y Airflow.",
-      "link": "Ver mi carrera"
-    },
-    {
-      "route": "projects",
-      "eyebrow": "Aprendiendo en público",
-      "title": "Proyectos y escritos",
-      "text": "Proyectos abiertos donde pruebo herramientas nuevas, como CDC con Debezium e Iceberg, y lo que aprendo en el camino.",
-      "link": "Ver proyectos"
-    }
-  ],
+  "linkedin": "Mi experiencia completa está en LinkedIn",
+  "projectsTitle": "Proyectos",
+  "projectsLead": "Proyectos abiertos donde pruebo herramientas y arquitecturas nuevas. El código está en GitHub.",
+  "writingTitle": "Escritos",
+  "writingText": "Estoy empezando a escribir sobre data engineering: lo que construyo, lo que se rompe y lo que aprendo en el camino.",
+  "writingLink": "Leer en Substack",
   "nowTitle": "Ahora",
   "nowUpdated": "Actualizado"
 }

@@ -1,6 +1,6 @@
 # luisbobadilladias.github.io
 
-My personal site: my work as a data engineer, side projects, and what I'm learning. Built with [Astro](https://astro.build) as a static site and deployed to GitHub Pages by GitHub Actions.
+My personal site: one page with a short intro, my side projects and a link to my writing. The full CV lives on LinkedIn. Built with [Astro](https://astro.build) as a static site and deployed to GitHub Pages by GitHub Actions.
 
 - Spanish (default): `/`
 - English: `/en/`
@@ -27,10 +27,8 @@ src/content/
   contact.json          email, WhatsApp number, LinkedIn, GitHub, Instagram (shared)
   es/  en/              one folder per language, same file names in both
     site.json           nav labels, footer, small UI strings, default SEO description
-    home.json           home tagline and the cards
+    home.json           intro, LinkedIn link text, Projects and Writing headings, Substack blurb
     now.md              the "Ahora / Now" block on the home page
-    career.json         Plub narrative, timeline, education, certifications, skills
-    projects.json       projects page headings and the Substack blurb
     projects/*.md       project cards (one file each)
 ```
 
@@ -48,13 +46,11 @@ Copy an existing file in `src/content/es/projects/`, rename it, edit the frontma
 
 ### Writing
 
-Posts live on Substack (`substack` in `src/content/contact.json`). The site only links to it from the Projects page and the footer.
+Posts live on Substack (`substack` in `src/content/contact.json`). The site links to it from the Writing section on the home page and the footer.
 
-### Photo, CV and badges
+### Photo and share images
 
 - Photo: `src/assets/luis.jpg` (square). Home banner: `src/assets/space.jpg`.
-- CV: `public/cv.pdf`.
-- Certification badges: `src/assets/badges/<name>.png`, referenced as `"badge": "<name>"` in `career.json`.
 - Social share images: `npm run og` regenerates `public/og/` from the photo. Re-run it if you change the photo or your title.
 
 ## Deploy

@@ -1,6 +1,6 @@
 ---
 import type { Lang, RouteKey } from '../lib/i18n';
-import { navKeys, routes, otherLang } from '../lib/i18n';
+import { navKeys, routes, sections, otherLang } from '../lib/i18n';
 import { site } from '../lib/content';
 
 interface Props {
@@ -24,7 +24,7 @@ const other = otherLang(lang);
         {
           navKeys.map((k) => (
             <li>
-              <a href={routes[k][lang]} aria-current={route === k ? 'page' : undefined}>
+              <a href={`${routes.home[lang]}#${sections[k][lang]}`}>
                 {s.nav[k]}
               </a>
             </li>

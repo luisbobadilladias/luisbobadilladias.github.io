@@ -5,10 +5,14 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://luisbobadilladias.com',
   trailingSlash: 'always',
-  // Consulting was removed in Dec 2026; old links land on the home page.
+  // Consulting, Career and Projects pages were removed in Dec 2026; old links land on the one-page home.
   redirects: {
     '/consultoria/': '/',
     '/en/consulting/': '/en/',
+    '/carrera/': '/',
+    '/en/career/': '/en/',
+    '/proyectos/': '/#proyectos',
+    '/en/projects/': '/en/#projects',
   },
   integrations: [
     sitemap({

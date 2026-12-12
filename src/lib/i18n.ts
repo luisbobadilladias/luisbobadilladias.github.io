@@ -5,12 +5,18 @@ export const defaultLang: Lang = 'es';
 /** Every page exists in both languages. The ES/EN toggle and hreflang tags use this map. */
 export const routes = {
   home: { es: '/', en: '/en/' },
-  career: { es: '/carrera/', en: '/en/career/' },
-  projects: { es: '/proyectos/', en: '/en/projects/' },
 } as const;
 
 export type RouteKey = keyof typeof routes;
-export const navKeys: RouteKey[] = ['career', 'projects'];
+
+/** Sections of the one-page home, by language. The nav links jump to them. */
+export const sections = {
+  projects: { es: 'proyectos', en: 'projects' },
+  writing: { es: 'escritos', en: 'writing' },
+} as const;
+
+export type SectionKey = keyof typeof sections;
+export const navKeys: SectionKey[] = ['projects', 'writing'];
 
 export const otherLang = (lang: Lang): Lang => (lang === 'es' ? 'en' : 'es');
 

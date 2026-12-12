@@ -2,9 +2,10 @@
 import { Image } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import type { Lang, RouteKey } from '../lib/i18n';
-import { routes, otherLang } from '../lib/i18n';
-import { home, site, getNow } from '../lib/content';
+import type { Lang } from '../lib/i18n';
+import { routes, sections, otherLang } from '../lib/i18n';
+import { home, site, contact, getNow, getProjects } from '../lib/content';
+import { brandIcons } from '../lib/icons';
 import { postDate } from '../lib/format';
 import { personSchema } from '../lib/seo';
 import photo from '../assets/luis.jpg';
@@ -16,6 +17,10 @@ interface Props {
 const { lang } = Astro.props;
 const t = home[lang];
 const s = site[lang];
+const ui = s.ui;
+const projects = await Promise.all(
+  (await getProjects(lang)).map(async (p) => ({ ...p, Content: (await render(p)).Content })),
+);
 const now = await getNow(lang);
 const { Content: NowContent } = await render(now);
 ---
@@ -44,6 +49,9 @@ const { Content: NowContent } = await render(now);
       <p class="eyebrow">{s.role} · {s.location}</p>
       <h1>{t.greeting}</h1>
       <p class="lead">{t.tagline}</p>
+      <p class="all hero-link">
+        <a href={contact.linkedin} target="_blank" rel="me noopener">{t.linkedin} →</a>
+      </p>
     </div>
     <div class="hero-media">
       <Image
@@ -58,22 +66,55 @@ const { Content: NowContent } = await render(now);
     </div>
   </section>
 
-  <section class="section wrap" aria-labelledby="cards-title">
-    <h2 id="cards-title" class="visually-hidden">{t.cardsTitle}</h2>
-    <ul class="grid grid-2 clean-list">
+  <section class="section wrap anchor" id={sections.projects[lang]} aria-labelledby="projects-title">
+    <h2 id="projects-title">{t.projectsTitle}</h2>
+    <p class="muted section-lead">{t.projectsLead}</p>
+    <div class="grid grid-2">
       {
-        t.cards.map((c) => (
-          <li class="card card-link">
-            <p class="eyebrow">{c.eyebrow}</p>
-            <h3>{c.title}</h3>
-            <p class="muted">{c.text}</p>
-            <p class="more">
-              <a href={routes[c.route as RouteKey][lang]}>{c.link} →</a>
-            </p>
-          </li>
+        projects.map(({ data, Content }) => (
+          <article class="card">
+            <p class:list={['status', `status-${data.status}`]}>{ui.status[data.status]}</p>
+            <h3>{data.title}</h3>
+            <p class="summary">{data.summary}</p>
+            <div class="prose muted">
+              <Content />
+            </div>
+            {data.tags.length > 0 && (
+              <ul class="chips">
+                {data.tags.map((tag) => (
+                  <li class="chip">{tag}</li>
+                ))}
+              </ul>
+            )}
+            {(data.url || data.repo) && (
+              <p class="links">
+                {data.url && (
+                  <a href={data.url} target="_blank" rel="noopener">
+                    {ui.visit}
+                  </a>
+                )}
+                {data.repo && (
+                  <a href={data.repo} target="_blank" rel="noopener">
+                    {ui.repo}
+                  </a>
+                )}
+              </p>
+            )}
+          </article>
         ))
       }
-    </ul>
+    </div>
+  </section>
+
+  <section class="section wrap anchor" id={sections.writing[lang]} aria-labelledby="writing-title">
+    <h2 id="writing-title">{t.writingTitle}</h2>
+    <div class="card writing">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" class="writing-icon"><path d={brandIcons.substack} /></svg>
+      <div>
+        <p>{t.writingText}</p>
+        <p class="all"><a href={contact.substack} target="_blank" rel="me noopener">{t.writingLink} →</a></p>
+      </div>
+    </div>
   </section>
 
   <section class="wrap" aria-labelledby="now-title">
@@ -165,6 +206,69 @@ const { Content: NowContent } = await render(now);
       width: 240px;
       height: 240px;
     }
+  }
+  .hero-link {
+    margin: 1.25rem 0 0;
+    font-weight: 700;
+  }
+  .space-hero .hero-link a {
+    color: var(--magenta-light);
+  }
+  .anchor {
+    scroll-margin-top: 1rem;
+  }
+  .section-lead {
+    margin-top: -0.5rem;
+    margin-bottom: 1.5rem;
+    max-width: 40rem;
+  }
+  .status {
+    align-self: flex-start;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.2rem 0.55rem;
+    border-radius: 0.3rem;
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    margin-bottom: 0.9rem;
+  }
+  .status-in-progress {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .status-available {
+    background: var(--chip-bg);
+    border-color: var(--chip-bg);
+    color: var(--chip-text);
+  }
+  .summary {
+    font-weight: 500;
+  }
+  .links {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0 0;
+  }
+  .writing {
+    flex-direction: row;
+    gap: 1.25rem;
+    align-items: flex-start;
+    max-width: 44rem;
+  }
+  .writing p {
+    margin-top: 0;
+  }
+  .writing .all {
+    margin: 0.75rem 0 0;
+    font-weight: 700;
+  }
+  .writing-icon {
+    width: 2rem;
+    height: 2rem;
+    flex: none;
+    color: var(--accent);
   }
   .now {
     display: grid;

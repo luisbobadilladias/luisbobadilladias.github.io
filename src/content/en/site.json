@@ -7,8 +7,8 @@
   "navLabel": "Main",
   "nav": {
     "home": "Home",
-    "career": "Career",
-    "projects": "Projects"
+    "projects": "Projects",
+    "writing": "Writing"
   },
   "langToggle": {
     "label": "Language",

@@ -6,10 +6,6 @@ import esSite from '../content/es/site.json';
 import enSite from '../content/en/site.json';
 import esHome from '../content/es/home.json';
 import enHome from '../content/en/home.json';
-import esCareer from '../content/es/career.json';
-import enCareer from '../content/en/career.json';
-import esProjects from '../content/es/projects.json';
-import enProjects from '../content/en/projects.json';
 
 import contact from '../content/contact.json';
 export { contact };
@@ -18,8 +14,6 @@ export { contact };
 type Pair<T> = Record<Lang, T>;
 export const site: Pair<typeof esSite> = { es: esSite, en: enSite };
 export const home: Pair<typeof esHome> = { es: esHome, en: enHome };
-export const career: Pair<typeof esCareer> = { es: esCareer, en: enCareer };
-export const projectsPage: Pair<typeof esProjects> = { es: esProjects, en: enProjects };
 
 const inLang = (lang: Lang) => (entry: { id: string }) => splitId(entry.id).lang === lang;
 
